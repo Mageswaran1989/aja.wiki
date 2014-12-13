@@ -4,6 +4,7 @@
 - `git add <files>`
 - `git commit -m "<message>"`
 - `git push origin HEAD`
+- `git checkout -b develop origin/develop`
 - `git rebase origin/master` to update develop branch to the latest master branch
 
 ### Contributers:
