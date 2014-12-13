@@ -10,8 +10,9 @@ Before you read further Aja team(for now myself!) assumes you are a big time gee
     $ sudo apt-get install cmake-gui
 
 ## Download
-Goto your Area51 and give this command
-    $ git clone https://github.com/Mageswaran1989/aja/
+Go to your Area51 and give this command
+
+     $ git clone https://github.com/Mageswaran1989/aja/
 
 ## Build
     $ cd aja
