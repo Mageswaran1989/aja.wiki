@@ -11,13 +11,13 @@ Before you read further Aja team(for now myself!) assumes you are a big time gee
 
 ## Download
 Goto your Area51 and give this command
-$ git clone https://github.com/Mageswaran1989/aja/
+    $ git clone https://github.com/Mageswaran1989/aja/
 
 ## Build
-$ cd aja
-$ mkdir build 
-$ cd build
-$ cmake ../ or cmake-gui ../
-$ make
-$ cd example
+    $ cd aja
+    $ mkdir build 
+    $ cd build
+    $ cmake ../ or cmake-gui ../
+    $ make
+    $ cd example
 
