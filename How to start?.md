@@ -1,4 +1,4 @@
-Thinking how to install this piece of junk and to know what the hell it does?
+Thinking how to install this piece of junk and get to know what the hell it does?
 Luckily Aja uses CMake to make your life simpler.
 
 Before you read further, Aja team(for now myself!) assumes that you are a big time geek in Linux, if not don't hesitate to be a one.
