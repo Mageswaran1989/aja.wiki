@@ -1,3 +1,3 @@
-**How to use examples?**
-1. Fuzziffier
-2. Hopfield Network
+**How to run examples?**
+* Fuzziffier
+* Hopfield Network
