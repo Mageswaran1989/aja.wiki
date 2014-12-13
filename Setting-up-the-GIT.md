@@ -1,0 +1,21 @@
+### Myself:
+- `git clone https://github.com/Mageswaran1989/aja`
+- `git checkout -b new_branch_name`
+- `git add <files>`
+- `git commit -m "<message>"`
+- `git push origin HEAD`
+- `git rebase origin/master` to update develop branch to the latest master branch
+
+### Contributers:
+Go to your https://github.com/ account and fork Aja into your account
+- `git clone https://github.com/<YOURNAME>/aja`
+- `git remote add upstream https://github.com/Mageswaran1989/aja.git` to add & track mainline Aja changes
+- `git remote show origin`
+- `git fetch upstream` to update your copy of upstream
+- `git checkout -b new_branch_name upstream/master` to create a branch with respect to upstream/master branch
+- `git checkout -b new_branch_name upstream/develop` to create a branch with respect to upstream/develop branch
+- `git add <files>`
+- `git commit -m "<message>"`
+- `git push origin HEAD`
+- `git show` to check your changes that are commited
+- `git log` to see committed messages
