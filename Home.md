@@ -9,7 +9,7 @@ The page you are reading on! This will contain all the materials to start with A
 1. [Artificial Neural Network](https://github.com/Mageswaran1989/aja/wiki/1.-Artificial-Neural-Network)  
 2. [Fuzzy](https://github.com/Mageswaran1989/aja/wiki/2.-Fuzzy)  
 3. [Sensors](https://github.com/Mageswaran1989/aja/wiki/3.-Sensors)  
-- 3.1. [Linux Sensors](https://github.com/Mageswaran1989/aja/wiki/3.1-Linux-Sensors)  
+         3.1. [Linux Sensors](https://github.com/Mageswaran1989/aja/wiki/3.1-Linux-Sensors)  
 
 **Miscellaneous**  
 [How to start?](https://github.com/Mageswaran1989/aja/wiki/How-to-start%3F)  
