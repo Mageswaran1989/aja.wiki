@@ -1,4 +1,5 @@
 ### Myself:
+Git is such an easy tool to use, you know? no matter what I do I always need to refer these commands once in a while...
 - `git clone https://github.com/Mageswaran1989/aja`
 - `git checkout -b new_branch_name`
 - `git add <files>`
