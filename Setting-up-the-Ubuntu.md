@@ -1,0 +1,50 @@
+
+Why Aja uses **Ubuntu** and not **Windows**? find out yourself by spending some time in setting up your machine/computer with Ubuntu and running this library. Are you a big fan of **Windows development environment** and wanted Aja support on it, be the first one to share it!  
+
+Check the official [Ubuntu](http://www.ubuntu.com/) website! Founded by millionaire [Mark Shuttleworth](http://en.wikipedia.org/wiki/Mark_Shuttleworth) and funded by Canonical Ltd.
+
+Two versions to choose from [12.04 LTS](http://releases.ubuntu.com/12.04/ubuntu-12.04.5-desktop-amd64.iso) or [14.04 LTS](http://releases.ubuntu.com/14.04/ubuntu-14.04-desktop-amd64.iso). 
+Which is an ISO image, use some popular ISO burner available in the market or use "Start up Disk Creator"(from existing Ubuntu) to create a USB/DVD installer.
+
+Change your BIOS order of boot, to load the image from USB/DVD.  
+Follow the on-screen instruction to install a new copy of Ubuntu in your machine.  
+
+## Dual Boot
+Ubuntu official links click [here](https://help.ubuntu.com/community/WindowsDualBoot) or [here](http://askubuntu.com/questions/221835/installing-ubuntu-on-a-pre-installed-windows-8-64-bit-system-uefi-supported).   
+What the hell is this? I got your mind voice! The best way is to use Youtube, this time for some techie stuff.
+- [Dual boot](https://www.youtube.com/results?filters=year&search_query=windows+%2B+ubuntu+dual+boot&lclk=year) 
+- [Windows + VMware + Ubuntu](https://www.youtube.com/results?filters=year&lclk=year&search_query=windows+%2B+vmware+%2B+ubuntu) 
+
+Make sure you have a means to connect your machine to Internet.
+- If you have a Ethernet connection well and good, go a head. 
+- If you have data card, make sure that is Linux compatible and again use **Google** guru for setting up your device. 
+_**For first time users it is highly recommended to use Ethernet connection, the traditional one!**_
+  
+With Ubuntu installed and internet connection in place, go to StartMenu and type `Terminal` or `Ctrl + T` and execute the following commands
+
+`sudo apt-get update`  
+`sudo apt-get install build-essential`  
+`sudo apt-get install openssh-server`  
+`sudo apt-get install g++`  
+`sudo apt-get install git`  
+`sudo apt-get install ant`  
+`sudo apt-get install cmake`  
+`sudo apt-get install freeglut3-dev`  
+`sudo apt-get install openjdk-7-jre`  
+`sudo apt-get install cmake-gui`  
+`sudo apt-get install package-name:i386`   
+`sudo apt-get install texlive-full`
+`sudo apt-get install doxygen`  
+`sudo apt-get install doxygen-gui`  
+`sudo apt-get install graphviz`  
+
+## Tools Used
+[Latex](http://www.latex-project.org/)  
+[CMake](http://www.cmake.org/)  
+[Doxygen](http://www.stack.nl/~dimitri/doxygen/)  
+
+## Why LTS?  
+**From Ubuntu**  
+LTS is an abbreviation for “Long Term Support”.  
+We issue a new desktop and server release every six months. That means you'll always have the latest and greatest applications that the open source world has to offer. Ubuntu is designed with security in mind. You get free security updates for at least 18 months on the desktop and server.  
+With the Long Term Support (LTS) version you get three years support on the desktop, and five years on the server. There is no extra fee for the LTS version, we make our very best work available to everyone on the same free terms. Upgrades to new versions of Ubuntu are and always will be free of charge.
