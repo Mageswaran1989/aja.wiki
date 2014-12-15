@@ -19,6 +19,8 @@
 * OpenCV
 * PCL  
 
+And the last but not the least the scary **Mathematics** :)
+
 and the list keeps growing!
 
 
