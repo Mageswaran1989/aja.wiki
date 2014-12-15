@@ -1,4 +1,5 @@
-# Welcome to the aja wiki!
+# Welcome to the Aja wiki!
+The joy of inventing a library in a wild way! **A**dventurous**J**oyfull**A**chievement
 
 [Why yet another junk?](https://github.com/Mageswaran1989/aja/wiki/Why-yet-another-junk%3F)
 
