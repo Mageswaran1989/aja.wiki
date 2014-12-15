@@ -1,5 +1,7 @@
 # Welcome to the aja wiki!
 
+[Why yet another junk?](https://github.com/Mageswaran1989/aja/wiki/Why-yet-another-junk%3F)
+
 Aja wiki is split into two parts  
 * Git Wiki
 * Documentation generated using LaTeX  
