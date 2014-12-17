@@ -114,7 +114,10 @@ LaTeX source:
 `\label{emc}`  
 `E = mc^2`  
 `\end{equation}`  
-`Please memorize Equation \ref{emc}.`  
+`Please memorize Equation \ref{emc}.\\`  
+
+`We bet it could be no more easier way to write below equation \\`  
+`$$\Pr\left[\sum_{i=1}^k X_i > c \right] \leq 2^{-\Omega(c^2 k)}$$`  
 `\end{document}`  
 
 The best link we could find for an on-line LaTeX compiler is [Google Docs Tool](http://docs.latexlab.org/)
