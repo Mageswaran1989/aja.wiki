@@ -6,7 +6,7 @@
 * C++
 * Java
 * Markdown
-* LaTex
+* LaTeX
 * Perl  
 
 #### Operating Systems like
