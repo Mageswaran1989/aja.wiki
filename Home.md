@@ -26,4 +26,4 @@ All the theory and mathematics that you shall need to know to use this library, 
 [LaTeX crash course](https://github.com/Mageswaran1989/aja/wiki/LaTeX-crash-Course)  
 
 
-## [What would you learn?](https://github.com/Mageswaran1989/aja/wiki/What-you-would-learn%3F)
+## [What would you learn?](https://github.com/Mageswaran1989/aja/wiki/What-would-you--learn%3F)
