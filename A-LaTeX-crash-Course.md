@@ -1,7 +1,11 @@
-Aja team was searching for a way to document its research work somewhere some way for free, with less effort to maintain and distribute. That is when we have come across [OpenNN](http://opennn.cimne.com/) which uses LaTex for its documentation. Yes your guess is correct Ctrl + C and Ctrl + v, we are done!  
+Aja team was searching for a way to document its research work somewhere some way for free, with less effort to maintain and distribute. That is when we have come across [OpenNN](http://opennn.cimne.com/) which uses LaTex for its documentation.  
+Yes your guess is correct Ctrl + c and Ctrl + v, we are done!  
 
-For those who are interested to create your own technical documentation in an easy way with hassles way, we guess this is the best way.  
-We will cover some of the basics that needs to be known to start off.  
+For those who are interested to create your own technical documentation in an easy way without any hassles, we guess this is the best way.  
+
+The common question that would have raised in you head by now, why will I need to know a new language? when there are N tools out there that does the job in few clicks. We will answer your doubt, with our documents!
+
+We will cover here some of the basics that needs to be known to start off.  
 **Assumptions: You are using Ubuntu and followed our setup**
 
 ## Basic Rules
@@ -20,7 +24,7 @@ To get a comment, use the percent sign `%` at the beginning of a line. The rest 
 commented out.  
 
 ## Starting a new document
-The most basic (empty) document has only three parts:
+The most basic (empty) document has only three parts:  
 `\documentclass{article}`  
 `\begin{document}`  
 `\end{document}`  
@@ -37,23 +41,23 @@ file.
 One important thing to do is to organize our document well.
 
 ### Sectioning  
-There are two sectioning commands that will be useful for us: 
-`\section{Name of section}` and  
+There are two sectioning commands that will be useful for us:   
+`\section{Name of section}` and    
 `\subsection{Name of subsection}`.  
 Use these to separate different problems or subproblems in the assignment.
 
 ### Tables
 You can put stuff into tables by using the tabular environment. 
 
-LaTeX source:
-`\begin{tabular}{r|cl}`
-`1st column & 2nd column & 3rd column\\`
-`\hline`
-`a & b & c`
-`\end{tabular}`
+LaTeX source:  
+`\begin{tabular}{r|cl}`  
+`1st column & 2nd column & 3rd column\\`  
+`\hline`  
+`a & b & c`  
+`\end{tabular}`  
 
 Note that the command is called tabular and not table.  
-Important points:
+Important points:  
 - The “{r|cl}” after the tabular \begin{tabular} indicate the alignment of the three columns: right,
 center, and left. This is mandatory as it specifies the layout of the table. For more columns, type more
 alignment commands, e.g. for a table with 5 columns all aligned to the right, you would use rrrrr.
@@ -62,3 +66,55 @@ columns.’
 - The & separates the columns in the body of the table.
 - A \\ signifies the end of each line of the table.
 - The command \hline means that a horizontal line should be inserted.
+
+## Lists
+You can put stuff into ordered and unordered lists by using the enumerate and itemize commands, respectively.  
+
+LaTeX Source:
+
+Unordered list:  
+`\begin{itemize}`
+`\item This is one item.`  
+`\item This is another.`  
+`\end{itemize}`  
+Ordered list:  
+`\begin{enumerate}`  
+`\item This is the first item.`  
+`\item This is the second.`  
+`\end{enumerate}`  
+
+## Labels and references  
+It is useful to refer to the section number at times. This may be done by using the `\label{labelname}`
+command. Place this right after you start a section. Then, you may refer to the section number by using
+`\ref{labelname}`. This will also be useful to refer to math equations.
+Note that LaTeX creates and uses a bunch of auxiliary files. Thus you will have to invoke it twice to compile a
+file that has labels and references, or if those labels and references have changed since the last compilation.
+
+## Math  
+The one and the only reason why we have chosen to use LATEX is because it is so powerful in typesetting mathematical expressions. It wins hands down versus word processors like Word to be specific MicroSoft Word.
+
+### Math Mode  
+Math expressions are separate from text in LaTeX. To enter a math environment in the middle of text, use
+the dollar sign `$`, for example `$F = ma$` produces `F = ma`. Everything between the two `$` signs will be
+considered math formula.  
+To type a math expression that is on its own line and centered, use `$$`
+
+LaTeX source:  
+The following is an important equation:
+$$E = mc^2$$
+
+To give an equation a number and have it referable, use the equation environment and use a `\label`command  
+LaTeX source:  
+`\documentclass[12pt]{article}`  
+`\title{\LaTeX Test Source}`  
+`\date{}`  
+`\begin{document}`  
+`The following is an important equation:`  
+`\begin{equation}`  
+`\label{emc}`  
+`E = mc^2`  
+`\end{equation}`  
+`Please memorize Equation \ref{emc}.`  
+`\end{document}`  
+
+The best link we could find for an on-line LaTeX compiler is [Google Docs Tool](http://docs.latexlab.org/)
