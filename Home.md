@@ -23,4 +23,7 @@ The page you are reading on! This will contain all the materials to start with A
 ## Documentation generated using LaTeX
 All the theory and mathematics that you shall need to know to use this library, would be put up here **aja/docs**.
 
+[LaTeX crash course](https://github.com/Mageswaran1989/aja/wiki/LaTeX-crash-Course)  
+
+
 ## [What you would learn?](https://github.com/Mageswaran1989/aja/wiki/What-you-would-learn%3F)
