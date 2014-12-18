@@ -30,3 +30,7 @@ Give me the right side of your brain, it doesn't fit there, looks ugly.
 We code! make mistakes and learn just like what we did when we were kids, let us destroy something and build something amazing.
 
 **We write a piece of code and see how good our code screws up the things.**
+
+
+http://leenissen.dk/fann/wp/
+http://opennn.cimne.com/
