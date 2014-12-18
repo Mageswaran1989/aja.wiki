@@ -43,6 +43,14 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install doxygen`  
 `sudo apt-get install doxygen-gui`  
 `sudo apt-get install graphviz`  
+sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb 
+$ sudo apt-get update
+sudo apt-get install cuda
+export CUDA_HOME=/usr/local/cuda-6.5 
+export LD_LIBRARY_PATH=${CUDA_HOME}/lib64 
+ 
+PATH=${CUDA_HOME}/bin:${PATH} 
+export PATH
 
 ## Tools Used
 [Latex](http://www.latex-project.org/)  
