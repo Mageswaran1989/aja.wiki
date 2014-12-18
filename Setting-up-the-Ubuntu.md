@@ -38,7 +38,8 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install openjdk-7-jre`  
 `sudo apt-get install cmake-gui`  
 `sudo apt-get install package-name:i386`   
-`sudo apt-get install texlive-full`
+`sudo apt-get install texlive-full`  
+`sudo apt-get install texmaker`  
 `sudo apt-get install doxygen`  
 `sudo apt-get install doxygen-gui`  
 `sudo apt-get install graphviz`  
