@@ -8,7 +8,7 @@ The common question that would have raised in you head by now, why will I need t
 We will cover here some of the basics that needs to be known to start off.  
 **Assumptions: You are using Ubuntu and followed our setup**
 
-Good place to start is [wiki](http://en.wikipedia.org/wiki/LaTeX).  
+Good place to start is [wiki](http://en.wikipedia.org/wiki/LaTeX) and LaTeX official guide [links](http://latex-project.org/guides/).    
 
 ## Basic Rules
 Basic LaTeX is just text with typesetting commands. Typesetting commands are usually preceded by `\`,
