@@ -124,4 +124,5 @@ LaTeX source:
 
 The best link we could find for an on-line LaTeX compiler is [Google Docs Tool](http://docs.latexlab.org/)  
 
-Check [here](http://clsi.latexlab.org/clsi/out/2eFPzKOvNDSC5_FVzUUv6Yfy1Zw_/072f982c1744825462e1b99193d57e1e.pdf?r=1418787116657) for output PDF 
+Following are the tutorial links what Aja team refers to make its documentation.
+- http://www.latex-tutorial.com/
