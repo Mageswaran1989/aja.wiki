@@ -43,7 +43,9 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install doxygen`  
 `sudo apt-get install doxygen-gui`  
 `sudo apt-get install graphviz`  
-`sudo apt-get install p7zip-full`  
+`sudo apt-get install p7zip-full` 
+`sudo apt-get install ia32-libs`  
+`sudo apt-get install nedit vim gedit-plugins`   
 
 ##### Installing OpenCL Drivers for NVidia Cards
 `sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb`  
