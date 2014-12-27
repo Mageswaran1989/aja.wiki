@@ -127,3 +127,4 @@ The best link we could find for an on-line LaTeX compiler is [Google Docs Tool](
 Following are the tutorial links what Aja team refers to make its documentation.
 - http://www.latex-tutorial.com/
 - http://www.latextemplates.com/cat/books
+- http://cremeronline.com/LaTeX/minimaltikz.pdf
