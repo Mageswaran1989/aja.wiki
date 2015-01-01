@@ -136,6 +136,7 @@ Following are the tutorial links what Aja team refers to make its documentation.
 ### Reference Links
 - [Tables](http://en.wikibooks.org/wiki/LaTeX/Tables)  
 - [Mathematics](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
+- [Macros](http://en.wikibooks.org/wiki/LaTeX/Macros)
 - [Lables & CrossReference](http://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
 - [Examples](http://www.texample.net/tikz/examples/)
 
