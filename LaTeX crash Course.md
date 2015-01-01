@@ -133,7 +133,10 @@ Following are the tutorial links what Aja team refers to make its documentation.
 - http://en.wikibooks.org/wiki/LaTeX/Floats,_Figures_and_Captions
 - http://www.forkosh.com/mimetextutorial.html
 
+### Reference Links
+- [Tables](http://en.wikibooks.org/wiki/LaTeX/Tables)  
+
+
 ### Templates we will use
-- http://www.latextemplates.com/template/wiley-book-style
 - http://www.ctan.org/pkg/tufte-latex
 - http://www.ctan.org/pkg/memoir
