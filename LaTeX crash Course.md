@@ -139,6 +139,7 @@ Following are the tutorial links what Aja team refers to make its documentation.
 - [Macros](http://en.wikibooks.org/wiki/LaTeX/Macros)
 - [Lables & CrossReference](http://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
 - [Examples](http://www.texample.net/tikz/examples/)
+- [Speical Characters](http://en.wikibooks.org/wiki/LaTeX/Special_Characters)
 
 ### Templates we will use
 - http://www.ctan.org/pkg/tufte-latex
