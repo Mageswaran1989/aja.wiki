@@ -137,6 +137,7 @@ Following are the tutorial links what Aja team refers to make its documentation.
 - [Tables](http://en.wikibooks.org/wiki/LaTeX/Tables)  
 - [Mathematics](http://en.wikibooks.org/wiki/LaTeX/Mathematics)
 - [Lables & CrossReference](http://en.wikibooks.org/wiki/LaTeX/Labels_and_Cross-referencing)
+- [Examples](http://www.texample.net/tikz/examples/)
 
 ### Templates we will use
 - http://www.ctan.org/pkg/tufte-latex
