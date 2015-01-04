@@ -7,6 +7,7 @@ Git is such an easy tool to use, you know? no matter what I do I always need to 
 - `git push origin HEAD`
 - `git checkout -b develop origin/develop`
 - `git rebase origin/master` to update develop branch to the latest master branch
+- 'git pull origin` to update local master with git repo master
 
 ### Contributers:
 Go to your https://github.com/ account and fork Aja into your account
