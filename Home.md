@@ -23,6 +23,10 @@ The page you are reading on! This will contain all the materials to start with A
 
 ## Documentation generated using LaTeX
 All the theory and mathematics that you shall need to know to use this library, would be put up here **aja/docs**.
+It is just a mere copy and paste work, kind of notes that Aja team needs for future reference and for the new comers who can put these junks together and make a masterpiece.
+
+**Contents in the documentation might not be in an organised manner, however the logical flow is maintained to an extend.**
+
 
 [LaTeX crash course](https://github.com/Mageswaran1989/aja/wiki/LaTeX-crash-Course)  
 
