@@ -12,11 +12,20 @@ For machine learning Java, R, Python and Octave/Matlab are the mainstream langua
 # Books:
 ## Neural Networks:
 1. **C++ Neural Networks and Fuzzy Logic** by Valluru B. Rao
+2. **[Deep Learning](http://www.iro.umontreal.ca/~bengioy/dlbook/)**
 
 ##Statistics:
 1. **Probability & Statistics for Engineers & Scientists** Ronald E. Walpole, Roanoke College, Raymond H. Myers, Virginia Tech, Sharon L. Myers, Radford University, Keying Ye
+
+# Links:
+- http://jmozah.github.io/links/
+- http://deeplearning4j.org/
+- http://neuralnetworksanddeeplearning.com/
 
 # Videos
 * http://meta-guide.com/videography/100-best-machine-learning-videos/
 * http://meta-guide.com/videography/100-best-neural-network-videos/
 * http://meta-guide.com/videography/100-best-deep-learning-videos/
+
+# Quora
+- http://www.quora.com/What-are-the-top-10-100-most-followed-questions-in-the-deep-learning-category-on-Quora
