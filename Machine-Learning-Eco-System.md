@@ -10,7 +10,11 @@ For machine learning Java, R, Python and Octave/Matlab are the mainstream langua
 * [hebel](https://github.com/hannes-brt/hebel) - GPU-Accelerated Deep Learning Library in Python.
 
 # Books:
-1. C++ Neural Networks and Fuzzy Logic by Valluru B. Rao
+## Neural Networks:
+1. **C++ Neural Networks and Fuzzy Logic** by Valluru B. Rao
+
+##Statistics:
+1. **Probability & Statistics for Engineers & Scientists** Ronald E. Walpole, Roanoke College, Raymond H. Myers, Virginia Tech, Sharon L. Myers, Radford University, Keying Ye
 
 # Videos
 * http://meta-guide.com/videography/100-best-machine-learning-videos/
