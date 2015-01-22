@@ -4,3 +4,6 @@ For machine learning Java, R, Python and Octave/Matlab are the mainstream langua
 * [Rapid Miner](https://rapidminer.com/) recently became friendly for used-implemented modules integration. 
 * [Scikit learn](http://scikit-learn.org/stable/), a python library and 
 * [R](http://www.r-project.org/) (caret) 
+* [Featureforge](https://github.com/machinalis/featureforge) A set of tools for creating and testing machine learning features, with a scikit-learn compatible API
+* [Neurolab](https://code.google.com/p/neurolab/) - is a simple and powerful Neural Network  Library for Python. Contains based neural networks, train algorithms and  flexible framework to create and explore other networks
+* [hebel](https://github.com/hannes-brt/hebel) - GPU-Accelerated Deep Learning Library in Python.
