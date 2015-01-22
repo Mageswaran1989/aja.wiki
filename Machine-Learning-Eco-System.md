@@ -9,7 +9,10 @@ For machine learning Java, R, Python and Octave/Matlab are the mainstream langua
 * [Neurolab](https://code.google.com/p/neurolab/) - is a simple and powerful Neural Network  Library for Python. Contains based neural networks, train algorithms and  flexible framework to create and explore other networks
 * [hebel](https://github.com/hannes-brt/hebel) - GPU-Accelerated Deep Learning Library in Python.
 
-# Books
+# Books:
+1. C++ Neural Networks and Fuzzy Logic by Valluru B. Rao
 
-#Videos
-- https://github.com/hannes-brt/hebel
+# Videos
+* http://meta-guide.com/videography/100-best-machine-learning-videos/
+* http://meta-guide.com/videography/100-best-neural-network-videos/
+* http://meta-guide.com/videography/100-best-deep-learning-videos/
