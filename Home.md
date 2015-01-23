@@ -10,6 +10,7 @@ Aja wiki is split into two parts
 
 ## Git Wiki
 The page you are reading on! This will contain all the materials to start with Aja and its development environment based on Ubuntu 12.04+.  
+- [Machine Learning EcoSystem](https://github.com/Mageswaran1989/aja/wiki/0.-Machine-Learning-Eco-System) 
 - [Artificial Neural Network](https://github.com/Mageswaran1989/aja/wiki/1.-Artificial-Neural-Network)  
 - [Fuzzy](https://github.com/Mageswaran1989/aja/wiki/2.-Fuzzy)  
 - [Sensors](https://github.com/Mageswaran1989/aja/wiki/3.-Sensors)  
