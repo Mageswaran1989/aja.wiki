@@ -46,6 +46,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install p7zip-full`   
 `sudo apt-get install ia32-libs`    
 `sudo apt-get install nedit vim gedit-plugins`     
+`sudo apt-get install r-base`
 
 ##### Installing OpenCL Drivers for NVidia Cards
 `sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb`  
@@ -64,6 +65,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 [Latex](http://www.latex-project.org/)  
 [CMake](http://www.cmake.org/)  
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/)  
+[RStudio](http://www.rstudio.com/)
 
 ## Why LTS?  
 **From Ubuntu**  
