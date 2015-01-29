@@ -1,7 +1,7 @@
 # Welcome to the Aja wiki!
 The joy of inventing a library in a wild way! **A**dventurous**J**oyfull**A**chievement
 
-[Why yet another junk?](https://github.com/Mageswaran1989/aja/wiki/Why-yet-another-junk%3F)  
+[Why yet another junk?](https://github.com/Mageswaran1989/aja/wiki/Why-yet-another-junk%3F) when all [these](https://github.com/search?l=C%2B%2B&q=neural+networks&ref=simplesearch&type=Repositories&utf8=%E2%9C%93) are already there!  
 [Enjoying the moment!](https://github.com/Mageswaran1989/aja/wiki/Enjoying-the-moment!)  
 
 Aja wiki is split into two parts  
