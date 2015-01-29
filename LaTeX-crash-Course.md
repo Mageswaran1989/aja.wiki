@@ -143,6 +143,7 @@ Following are the tutorial links what Aja team refers to make its documentation.
 - [Examples](http://www.texample.net/tikz/examples/)
 - [Speical Characters](http://en.wikibooks.org/wiki/LaTeX/Special_Characters)
 - [Source Code Listing](http://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings)
+- [Algorithms](http://en.wikibooks.org/wiki/LaTeX/Algorithms)
 
 ### Templates we will use
 - http://www.ctan.org/pkg/tufte-latex
