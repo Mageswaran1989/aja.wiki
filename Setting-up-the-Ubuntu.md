@@ -34,19 +34,26 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install git`  
 `sudo apt-get install ant`  
 `sudo apt-get install cmake`  
+
 `sudo apt-get install freeglut3-dev`  
 `sudo apt-get install openjdk-7-jre`  
-`sudo apt-get install cmake-gui`  
+
+`sudo apt-get install ia32-libs`  
 `sudo apt-get install package-name:i386`   
-`sudo apt-get install texlive-full`  
-`sudo apt-get install texmaker`  
+
+`sudo apt-get install cmake-gui`  
 `sudo apt-get install doxygen`  
 `sudo apt-get install doxygen-gui`  
+
 `sudo apt-get install graphviz`    
 `sudo apt-get install p7zip-full`   
-`sudo apt-get install ia32-libs`    
+  
 `sudo apt-get install nedit vim gedit-plugins`     
 `sudo apt-get install r-base`
+`sudo apt-get install texlive-full`  
+`sudo apt-get install texmaker`  
+
+`sudo apt-get install tinyxml*`
 
 ##### Installing OpenCL Drivers for NVidia Cards
 `sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb`  
