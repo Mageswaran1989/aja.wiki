@@ -73,7 +73,10 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 [CMake](http://www.cmake.org/)  
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/)  
 [RStudio](http://www.rstudio.com/)  
-[Weka](http://www.cs.waikato.ac.nz/ml/weka/downloading.html)
+
+## Library Setup
+[Weka](http://www.cs.waikato.ac.nz/ml/weka/downloading.html)  
+[Deeplearning4j](http://deeplearning4j.org/gettingstarted.htm)
 
 ## Why LTS?  
 **From Ubuntu**  
