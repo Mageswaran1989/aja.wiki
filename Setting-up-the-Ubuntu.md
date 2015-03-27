@@ -76,8 +76,8 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 
 ## Library Setup
 [Weka](http://www.cs.waikato.ac.nz/ml/weka/downloading.html)  
-[Deeplearning4j](http://deeplearning4j.org/gettingstarted.htm)
-[Mahout](http://mahout.apache.org/)  
+[Deeplearning4j](http://deeplearning4j.org/gettingstarted.htm)  
+[Mahout](http://mahout.apache.org/developers/buildingmahout.html)   
 [Try1](https://chameerawijebandara.wordpress.com/2014/01/03/install-mahout-in-ubuntu-for-beginners/)  
 
 ## Why LTS?  
