@@ -145,7 +145,8 @@ Following are the tutorial links what Aja team refers to make its documentation.
 - [Source Code Listing](http://en.wikibooks.org/wiki/LaTeX/Source_Code_Listings)
 - [Algorithms](http://en.wikibooks.org/wiki/LaTeX/Algorithms)
 - [Hyperlink](http://en.wikibooks.org/wiki/LaTeX/Hyperlinks)
-- [Paragraph Formating](http://en.wikibooks.org/wiki/LaTeX/Paragraph_Formatting)
+- [Paragraph Formating](http://en.wikibooks.org/wiki/LaTeX/Paragraph_Formatting)  
+- [Modular Documents](http://en.wikibooks.org/wiki/LaTeX/Modular_Documents)  
 
 ### Templates we will use
 - http://www.ctan.org/pkg/tufte-latex
