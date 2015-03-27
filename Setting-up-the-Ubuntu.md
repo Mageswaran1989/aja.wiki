@@ -72,7 +72,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 [Latex](http://www.latex-project.org/)  
 [CMake](http://www.cmake.org/)  
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/)  
-[RStudio](http://www.rstudio.com/)
+[RStudio](http://www.rstudio.com/)  
 [Weka](http://www.cs.waikato.ac.nz/ml/weka/downloading.html)
 
 ## Why LTS?  
