@@ -81,6 +81,20 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 [Mahout](http://mahout.apache.org/developers/buildingmahout.html)   
 [Try1](https://chameerawijebandara.wordpress.com/2014/01/03/install-mahout-in-ubuntu-for-beginners/)  
 
+## Environment Variables  
+export CUDA_HOME=/usr/local/cuda-6.5  
+export LD_LIBRARY_PATH=${CUDA_HOME}/lib64/  
+PATH=${CUDA_HOME}/bin:${PATH}  
+export PATH  
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/usr/local/lib/  
+export OPENCL_INCLUDE_DIRS=/usr/local/cuda/include/  
+export OPENCL_LIBRARIES=/usr/local/cuda/lib64/  
+export OPENCL_INCLUDE_DIR=/usr/local/cuda/includei/  
+export OPENCL_LIBRARY=/usr/local/cuda/lib64/libOpenCL.so  
+export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"  
+PATH="$JAVA_HOME/bin:/opt/mahout/bin:$PATH"  
+
+
 ## Why LTS?  
 **From Ubuntu**  
 LTS is an abbreviation for “Long Term Support”.  
