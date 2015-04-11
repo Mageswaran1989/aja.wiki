@@ -37,6 +37,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 
 `sudo apt-get install freeglut3-dev`  
 `sudo apt-get install openjdk-7-jre`  
+`sudo apt-get install openjdk-7-jdk`  
 
 `sudo apt-get install ia32-libs`  
 `sudo apt-get install package-name:i386`   
