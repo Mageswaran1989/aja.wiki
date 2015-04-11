@@ -81,7 +81,8 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 [Mahout](http://mahout.apache.org/developers/buildingmahout.html)   
 [Try1](https://chameerawijebandara.wordpress.com/2014/01/03/install-mahout-in-ubuntu-for-beginners/)  
 
-## Environment Variables  
+## Environment Variables   
+**vim ~/.bashrc** 
 export CUDA_HOME=/usr/local/cuda-6.5  
 export LD_LIBRARY_PATH=${CUDA_HOME}/lib64/  
 PATH=${CUDA_HOME}/bin:${PATH}  
@@ -92,8 +93,20 @@ export OPENCL_LIBRARIES=/usr/local/cuda/lib64/
 export OPENCL_INCLUDE_DIR=/usr/local/cuda/includei/  
 export OPENCL_LIBRARY=/usr/local/cuda/lib64/libOpenCL.so  
 export JAVA_HOME="/usr/lib/jvm/java-7-openjdk-amd64"  
-PATH="$JAVA_HOME/bin:/opt/mahout/bin:$PATH"  
+PATH="$JAVA_HOME/bin:/opt/mahout/bin:$PATH"    
 
+**vim ~/.vimrc**   
+
+set tabstop=4       " The width of a TAB is set to 4.  
+                    " Still it is a \t. It is just that  
+                    " Vim will interpret it to be having  
+                    " a width of 4.  
+
+set shiftwidth=4    " Indents will have a width of 4  
+
+set softtabstop=4   " Sets the number of columns for a TAB  
+
+set expandtab       " Expand TABs to spaces  
 
 ## Why LTS?  
 **From Ubuntu**  
