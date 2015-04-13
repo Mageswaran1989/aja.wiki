@@ -80,6 +80,10 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 [Deeplearning4j](http://deeplearning4j.org/gettingstarted.htm)  
 [Mahout](http://mahout.apache.org/developers/buildingmahout.html)   
 [Try1](https://chameerawijebandara.wordpress.com/2014/01/03/install-mahout-in-ubuntu-for-beginners/)  
+https://github.com/apache/mahout  
+Spark  
+https://github.com/apache/spark  
+
 
 ## Environment Variables   
 **vim ~/.bashrc**   
