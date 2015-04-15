@@ -56,6 +56,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 
 `sudo apt-get install tinyxml*`  
 
+`sudo apt-get install maven`  
 `sudo apt-get install scala`  
 
 
