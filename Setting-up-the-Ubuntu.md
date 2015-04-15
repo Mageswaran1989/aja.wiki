@@ -54,7 +54,10 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install texlive-full`  
 `sudo apt-get install texmaker`  
 
-`sudo apt-get install tinyxml*`
+`sudo apt-get install tinyxml*`  
+
+`sudo apt-get install scala`  
+
 
 ##### Installing OpenCL Drivers for NVidia Cards
 `sudo dpkg -i cuda-repo-ubuntu1404_6.5-14_amd64.deb`  
