@@ -59,7 +59,9 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install maven`  
 `sudo apt-get install scala`  
 
-- For Java JRE/JDKs  http://www.wikihow.com/Install-Oracle-Java-JDK-on-Ubuntu-Linux
+- For Java JRE/JDKs  
+http://www.wikihow.com/Install-Oracle-Java-JDK-on-Ubuntu-Linux  
+https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get  
 
 
 ##### Installing OpenCL Drivers for NVidia Cards
