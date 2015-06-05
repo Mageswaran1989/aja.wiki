@@ -33,7 +33,8 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install g++`  
 `sudo apt-get install git`  
 `sudo apt-get install ant`  
-`sudo apt-get install cmake`  
+`sudo apt-get install cmake` 
+`sudo apt-get install python-pip`   
 
 `sudo apt-get install freeglut3-dev`  
 `sudo apt-get install openjdk-7-jre`  
@@ -61,6 +62,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 
 `sudo apt-get install libgfortran3`  
 `sudo apt-get install jblas`  
+`sudo pip install wget`  
 
 - For Java JRE/JDKs  
 http://www.wikihow.com/Install-Oracle-Java-JDK-on-Ubuntu-Linux  
