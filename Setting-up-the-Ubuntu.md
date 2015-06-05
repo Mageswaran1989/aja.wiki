@@ -34,7 +34,8 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install git`  
 `sudo apt-get install ant`  
 `sudo apt-get install cmake` 
-`sudo apt-get install python-pip`   
+`sudo apt-get install python-pip` 
+`sudo apt-get install ipython-notebook`    
 
 `sudo apt-get install freeglut3-dev`  
 `sudo apt-get install openjdk-7-jre`  
