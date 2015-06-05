@@ -50,7 +50,7 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 `sudo apt-get install p7zip-full`   
   
 `sudo apt-get install nedit vim gedit-plugins`     
-`sudo apt-get install r-base`
+`sudo apt-get install r-base`  
 `sudo apt-get install texlive-full`  
 `sudo apt-get install texmaker`  
 
@@ -58,6 +58,9 @@ With Ubuntu installed and internet connection in place, go to StartMenu and type
 
 `sudo apt-get install maven`  
 `sudo apt-get install scala`  
+
+`sudo apt-get install libgfortran3`  
+`sudo apt-get install jblas`  
 
 - For Java JRE/JDKs  
 http://www.wikihow.com/Install-Oracle-Java-JDK-on-Ubuntu-Linux  
