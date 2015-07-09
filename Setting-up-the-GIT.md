@@ -10,7 +10,8 @@ Git is such an easy tool to use, you know? no matter what I do I always need to 
 - `git pull origin` to update local master with git repo master
 - `git rebase --interactive HEAD~N` where `N` is number of previous commits to merge into single commit,  
    leave the top commit message and change other `pick` tag to `s` and save the changes  
-- `git log` to see your changes and logs
+- `git log` to see your changes and logs  
+- `git config --global credential.helper 'cache --timeout 3600`  to cache user credentials  
 
 ### Contributers:
 Go to your https://github.com/ account and fork Aja into your account
