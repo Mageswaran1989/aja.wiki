@@ -34,5 +34,15 @@ It is just a mere copy and paste work, kind of notes that Aja team needs for fut
 You think the docs are bullshit and wanna change for God sake, then please take
 [LaTeX crash course](https://github.com/Mageswaran1989/aja/wiki/LaTeX-crash-Course)  
 
+## Markdown  - GitHub Wiki Language
+https://help.github.com/articles/github-flavored-markdown/
+https://guides.github.com/features/mastering-markdown/
+
+http://dillinger.io/
+https://stackedit.io/ - Good one!
+Browser-based text editor that can render Markdown on the fly.
+
+
+
 ## [External Links](https://github.com/Mageswaran1989/aja/wiki/External-Links)
 ## [What would you learn?](https://github.com/Mageswaran1989/aja/wiki/What-would-you--learn%3F)
