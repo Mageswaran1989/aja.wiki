@@ -2,7 +2,6 @@
 
 **Miscellaneous**  
 [How to start?](https://github.com/Mageswaran1989/aja/wiki/How-to-start%3F)  
-[How to run examples?](https://github.com/Mageswaran1989/aja/wiki/How-to-run-examples%3F)  
 [Setting up the GIT](https://github.com/Mageswaran1989/aja/wiki/Setting-up-the-GIT)  
 [Setting up the Ubuntu](https://github.com/Mageswaran1989/aja/wiki/Setting-up-the-Ubuntu)  
 
